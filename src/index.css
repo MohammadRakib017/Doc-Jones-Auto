@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@400;500;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-bento-bg: #000000;
+  --color-bento-card: #111111;
+  --color-bento-card-light: #222222;
+  --color-bento-red: #C62828;
+  --color-bento-red-hover: #b71c1c;
+  --color-bento-border: #222222;
+  --color-bento-border-hover: #C62828;
+}
+
+/* Custom global custom resets for absolute Bento Grid aesthetics */
+body {
+  background-color: #000000;
+  color: #eeeeee;
+}
+
+/* Custom Bento Glowing effect and glass panel looks */
+.bento-glow-red {
+  position: relative;
+  overflow: hidden;
+}
+.bento-glow-red::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 250px;
+  height: 250px;
+  background: radial-gradient(circle, rgba(198, 40, 40, 0.1) 0%, rgba(0,0,0,0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  transform: translate(30%, -30%);
+}
+
+.bento-glow-left-red {
+  position: relative;
+  overflow: hidden;
+}
+.bento-glow-left-red::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 200px;
+  height: 200px;
+  background: radial-gradient(circle, rgba(198, 40, 40, 0.08) 0%, rgba(0,0,0,0) 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+  transform: translate(-30%, 30%);
+}
+
+/* Smooth customized Webkit scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+::-webkit-scrollbar-thumb {
+  background: #222222;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C62828;
+}
+
